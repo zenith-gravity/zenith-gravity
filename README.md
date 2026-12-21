@@ -1,7 +1,4 @@
-
-# Hi, I'm Melissa Suda Holtmann
-
-### Data Science | Artificial Intelligence | Business Analytics
+![Melissa Suda Holtmann - Data Science and AI](./banner.png)
 
 I am a data science student graduating in December 2027, combining technical expertise in machine learning, statistical analysis, and data engineering with professional experience in production and project management.
 
