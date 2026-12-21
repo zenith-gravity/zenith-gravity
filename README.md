@@ -1,4 +1,9 @@
 ![Melissa Suda Holtmann - Data Science and AI](./banner.png)
+<p align="center">
+  <a href="www.linkedin.com/in/suda-melissa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Open_to-Summer_2027_Internships-238636?style=for-the-badge" alt="Open to internships">
+  <img src="https://img.shields.io/badge/Graduating-Dec_2027-414E6B?style=for-the-badge" alt="Graduation date">
+</p>
 
 I am a data science student graduating in December 2027, combining technical expertise in machine learning, statistical analysis, and data engineering with professional experience in production and project management.
 
