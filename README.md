@@ -60,6 +60,34 @@ I am passionate about applying artificial intelligence and data-driven solutions
 
 ## Featured Projects
 
+
+### [Chasing Ghosts — CERN Particle Physics Analysis](https://github.com/zenith-gravity/cern-particle-physics-analysis)
+
+<table>
+<tr>
+<td width="42%">
+<img src="https://raw.githubusercontent.com/zenith-gravity/cern-particle-physics-analysis/main/images/cern-preview.png" alt="CERN Particle Physics Power BI Dashboard" width="100%">
+</td>
+<td width="58%">
+
+Scientific data analysis of CERN CMS particle collision events using an interactive Power BI dashboard.
+
+**Key accomplishments:**
+- Processed 200,000 collision records.
+- Developed a star-schema analytical data model.
+- Compared dielectron and dimuon mass distributions.
+- Examined J/ψ, Upsilon, and Z resonance regions.
+- Developed interactive scientific visualizations.
+
+**Technologies:** Power BI, Power Query, DAX, Data Modeling
+
+<a href="https://github.com/zenith-gravity/cern-particle-physics-analysis">Explore Project →</a>
+
+</td>
+</tr>
+</table>
+
+
 ### [UFO Sightings — Statistical & Geospatial Analysis](https://github.com/zenith-gravity/ufo-sightings-analysis)
 
 <table>
