@@ -57,13 +57,34 @@ I am passionate about applying artificial intelligence and data-driven solutions
 - Data Preprocessing & Feature Engineering
 
 
+
 ## Featured Projects
 
-### [UFO Sightings Analysis](https://github.com/zenith-gravity/ufo-sightings-analysis)
-- Statistical and geospatial analysis of more than 80,000 historical sighting reports.
-- Custom K-means clustering implemented from scratch using NumPy.
-- Hypothesis testing, statistical modeling, and interactive data visualization.
-- Technologies: Python, R, NumPy, SciPy, D3.js.
+### [UFO Sightings — Statistical & Geospatial Analysis](https://github.com/zenith-gravity/ufo-sightings-analysis)
+
+<table>
+<tr>
+<td width="42%">
+<img src="./ufo-preview.png" alt="Six geographic K-means clusters of UFO sighting reports" width="100%">
+</td>
+<td width="58%">
+
+Machine learning and statistical analysis of over 80,000 historical UFO sighting reports.
+
+**Key accomplishments:**
+- Analyzed 70,877 geographic observations.
+- Implemented K-means clustering from scratch.
+- Conducted 95 clustering experiments.
+- Evaluated statistical significance and practical effect sizes.
+
+**Technologies:** Python, R, NumPy, SciPy, D3.js
+
+<a href="https://github.com/zenith-gravity/ufo-sightings-analysis">Explore Project →</a>
+
+</td>
+</tr>
+</table>
+
 
 ### [Amazon Reviews Analytics](https://github.com/zenith-gravity/Amazon-reviews-project)
 - Collaborative big data analytics project involving large-scale product review data.
